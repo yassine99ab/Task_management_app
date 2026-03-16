@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(pip install:*)",
+      "Bash(python seed.py:*)",
+      "Bash(npx create-react-app frontend --template default)",
+      "Bash(npm install:*)",
+      "Bash(npx react-scripts build:*)",
+      "Bash(python:*)"
+    ]
+  }
+}
